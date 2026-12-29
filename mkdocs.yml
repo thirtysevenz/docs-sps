@@ -1,0 +1,80 @@
+site_name: Splintershards (SPS)
+site_url: ${SITE_URL}
+repo_url: https://github.com/steem-monsters/docs
+repo_name: steem-monsters/docs
+edit_uri: https://github.com/steem-monsters/docs/edit/main/docs/
+
+nav:
+  - "Play to Earn & Reward Pools":
+      - Reward Pools: rewards.md
+      - "Staking & Earning": rewards/staking-and-earning.md
+      - Ranked Battles: rewards/ranked-battles.md
+      - Liquidity Pools: rewards/liquidity-pools.md
+      - Land Expansion: rewards/land-expansion.md
+      - Tournament Prizes: rewards/tournament-prizes.md
+      - Guild Brawls: rewards/guild-brawls.md
+      - SPS Validator Node Rewards: rewards/oracle-rewards.md
+  - SPS Chain:
+      - Delegated Proof of Stake (DPoS): sps-chain/delegated-proof-of-stake-dpos.md
+      - Validator Node Licenses: sps-chain/validator-node-licenses.md
+      - Node Operator Rewards: sps-chain/node-operator-rewards.md
+      - LICENSE Token Sale: sps-chain/license-token-sale.md
+  - Governance Voting System:
+      - Pre-Voting Phase: in-game-governance/pre-voting-phase.md
+      - Formal Voting Phase: in-game-governance/formal-voting-phase.md
+      - Proposal Implementation: in-game-governance/proposal-implementation.md
+      - Proposal Guidelines: in-game-governance/proposal-guidelines.md
+      - Proposal Topics: in-game-governance/proposal-topics.md
+  - Legal Disclaimer:
+      - Legal Disclaimer: disclaimers.md
+
+theme:
+  name: material
+  variant: modern
+  favicon: "https://d36mxiodymuqjm.cloudfront.net/docs/images/sps/sps-favicon.png"
+  logo: "https://d36mxiodymuqjm.cloudfront.net/docs/images/sps/sps-favicon.png"
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep orange
+      accent: deep orange
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tracking
+    - search.highlight
+    - content.action.edit
+    - search.share
+    - content.code.annotate
+    - content.tabs.link
+
+plugins:
+  - search
+
+extra_css:
+  - assets/stylesheets/sps-social-icons.css
+
+markdown_extensions:
+  - codehilite:
+      guess_lang: false
+  - toc:
+      permalink: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/twitter
+      link: https://x.com/splinterlands
+    - icon: fontawesome/brands/discord
+      link: https://discord.gg/splinterlands
+    - icon: fontawesome/brands/telegram
+      link: https://t.me/splinterlandsHQ
+    - icon: fontawesome/brands/facebook
+      link: https://www.facebook.com/officialsplinterlands/
+    - icon: fontawesome/brands/hive
+      link: https://peakd.com/@splinterlands

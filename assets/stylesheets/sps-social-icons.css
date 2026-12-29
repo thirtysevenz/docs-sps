@@ -1,0 +1,69 @@
+/* Hide FontAwesome icons completely */
+.md-footer-social__link .md-icon {
+  display: none !important;
+}
+
+/* Twitter social icon */
+.md-footer-social__link[href="https://twitter.com/splinterlands"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-image: url("https://d36mxiodymuqjm.cloudfront.net/website/icons/social_twitter.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Discord social icon */
+.md-footer-social__link[href="https://discord.gg/splinterlands"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-image: url("https://d36mxiodymuqjm.cloudfront.net/website/icons/social_discord.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Telegram social icon */
+.md-footer-social__link[href="https://t.me/splinterlands"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-image: url("https://d36mxiodymuqjm.cloudfront.net/website/icons/social_telegram.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Facebook social icon */
+.md-footer-social__link[href="https://www.facebook.com/officialsplinterlands/"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-image: url("https://d36mxiodymuqjm.cloudfront.net/website/icons/social_facebook.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Hive social icon */
+.md-footer-social__link[href="https://hive.io/@splinterlands"]::before {
+  content: "";
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+  background-image: url("https://d36mxiodymuqjm.cloudfront.net/website/icons/social_hive.svg");
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+/* Hide repository link in header */
+[data-md-component="source"] {
+  display: none !important;
+}

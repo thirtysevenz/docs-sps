@@ -1,0 +1,2 @@
+site_url: "http://localhost:8000/"
+INHERIT: mkdocs.yml
